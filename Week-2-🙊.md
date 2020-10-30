@@ -86,3 +86,19 @@ Niet echt ergens. Ik moet gewoon gaan vlammen om morgen iets te hebben dat ik ka
 - Feedback verder verwerken van [Vincent](https://github.com/theonejonahgold/functional-programming/issues/3) en de [docenten](https://github.com/theonejonahgold/functional-programming/issues/2).
 
 ## 📅 Vrijdag 30 oktober
+
+### Wat heb ik vandaag gedaan?
+
+- College over D3 gekeken.
+- Diagram voor flow van RDW data gemaakt.
+- Feedback verwerkt van [Vincent](https://github.com/theonejonahgold/functional-programming/issues/3) en [Chelsea](https://github.com/theonejonahgold/functional-programming/issues/4).
+- De wiki, readme en code een flinke uplift gegeven.
+
+### Waar loop ik vast
+
+Ik denk dat ik echt in flinke tijdsdruk kom.
+
+### Wat ga ik van het weekend doen
+
+- De functional chain een stukje uitwerken
+- Concept schetsen maken
