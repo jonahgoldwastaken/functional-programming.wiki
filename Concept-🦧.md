@@ -154,7 +154,7 @@ Ik zal de voortgang van deze feedback-punten bijhouden in [Dit issue](https://gi
 
 ### Wat is de capaciteit van de parkeergarages?
 
-**Van [Specificatie gebied]**:
+**Van [Specificatie gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)**:
 
 - AreaId. Zodat ik de data kan koppelen aan andere datasets die informatie bevatten van dezelfde parkeergarage.
 - Capacity. Aantal beschikbare parkeerplekken.
