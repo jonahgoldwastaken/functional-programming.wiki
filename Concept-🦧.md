@@ -70,12 +70,12 @@ Ik zal de voortgang van deze feedback-punten bijhouden in [Dit issue](https://gi
 
 ## Aannames onderzoeksvragen
 
-- Naarmate je verder naar het centrum toe gaat vanaf de ring, zullen er rondom steeds meer parkeerplaatsen komen.
+- Naarmate je dichter bij de belangrijke locatie komt, zullen het aantal parkeerplekken steeds verder toenemen.
 - Er zijn veel parkeergarages waar je 24 uur per dag uit kan rijden, iets minder veel waar je 24 uur per dag in kan rijden.
 - Ik denk dat de gemiddelde sluitingstijd van een parkeergarage zo'n 12 uur 's nachts zal zijn.
 - Ik denk dat parkeergarages 's nachts niet hun tarieven veranderen.
 - Ik denk dat je bij alle parkeergarages binnen de ring 24 uur per dag uit kan rijden.
-- De capaciteit van de parkeerplaatsen neemt af naarmate je verder naar het centrum toe gaat.
+- De capaciteit van de parkeerplaatsen neemt toe naarmate je dichterbij de belangrijke locaties komt.
 
 ## Gebruikte variabelen
 
@@ -169,6 +169,8 @@ De eerste schets die ik heb gemaakt is een visualisatie waarin je kan zien tot h
 
 Ik zit er zelf aan te denken om ook andere belangrijke stadsdelen en monumenten mee te pakken, zoals het gebied rondom Amsterdam Zuid, de Rai en het station Sloterdijk. Ik zou graag willen weten of dit ook een goede stap is om te zetten.
 
-![Schets 1](docs/sketch_1.png)
+![Schets datavisualisatie](docs/sketch_1.png)
 
-![Schets 2](docs/sketch_2.png)
+Als feedback op het concept tot nu toe kreeg ik de goede tip om de aannames te verwerken in mijn schetsen. Dit heb ik verwerkt in de schets hieronder.
+
+![Schets datavisualisatie met aannames verwerkt](docs/sketch_2.png)
