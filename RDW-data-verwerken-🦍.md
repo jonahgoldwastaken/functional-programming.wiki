@@ -46,4 +46,4 @@ Met een extra avondje om de verloren tijd in te halen, heb ik de RDW data verwer
 
 Veel data is niet compleet, en dat heb ik eigenlijk gelaten zoals het is. De data zelf is verder erg schoon, en grotendeels consistent. Wanneer de data niet compleet is, laat ik dat zien door een onmogelijke waarde mee te geven, zoals Infinity voor de coördinaten van een parkeergebied en bepaalde string-waardes die expliciet vertellen dat een data-punt niet is ingevuld. Zo hoop ik het duidelijk te maken met D3 wanneer iets dus niet bestaat in een dataset.
 
-Als allerlaatste heb ik het project omgezet zodat ik D3 kan gaan gebruiken in een HTML bestand, dus nu is het alleen nog het concept verder uitwerken en het in D3 zetten. Dit procest kan je in de [frontend-data wiki vinden](https://github.com/theonejonahgold/frontend-data/wiki)
+Als allerlaatste heb ik het project omgezet zodat ik D3 kan gaan gebruiken in een HTML bestand, dus nu is het alleen nog het concept verder uitwerken en het in D3 zetten. Dit proces kan je in de [frontend-data wiki vinden](https://github.com/theonejonahgold/frontend-data/wiki)
