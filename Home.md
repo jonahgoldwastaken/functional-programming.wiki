@@ -10,7 +10,6 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 
 ### Opdracht
 
-- [Introductie 🐵](https://github.com/theonejonahgold/functional-programming/wiki/Introductie-🐵)
 - [Debriefing 🐒](https://github.com/theonejonahgold/functional-programming/wiki/Debriefing-🐒)
 - [Concept 🦧](https://github.com/theonejonahgold/functional-programming/wiki/Concept-🦧)
 
@@ -21,8 +20,8 @@ Hieronder vindt je de inhoudsopgave. Deze bevindt zich ook rechts van de pagina.
 
 ### Proces logboek
 
-- [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-1-🙉)
-- [Proces: week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/Proces:-week-2-🙊)
+- [Proces: week 1 🙉](https://github.com/theonejonahgold/functional-programming/wiki/Week-1-🙉)
+- [Proces: week 2 🙊](https://github.com/theonejonahgold/functional-programming/wiki/Week-2-🙊)
 
 ## Functional Programming Principes toegepast
 
@@ -33,5 +32,9 @@ Deze links verwijzen naar pagina's buiten deze wiki. Je zal de wiki dus verlaten
 - [Data immutability](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/immutability.md)
 - [Currying](https://en.wikipedia.org/wiki/Currying)
 - [Higher order functions](https://github.com/cmda-tt/course-20-21/blob/master/examples/functional-patterns/ho-functions.md)
+
+## Andere Wiki's
+
+- [Frontend Data](https://github.com/theonejonahgold/frontend-data/wiki)
 
 Pas op voor de apen, ze kunnen bijten.
