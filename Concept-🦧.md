@@ -174,3 +174,21 @@ Ik zit er zelf aan te denken om ook andere belangrijke stadsdelen en monumenten 
 Als feedback op het concept tot nu toe kreeg ik de goede tip om de aannames te verwerken in mijn schetsen. Dit heb ik verwerkt in de schets hieronder.
 
 ![Schets datavisualisatie met aannames verwerkt](docs/sketch_2.png)
+
+## Feedback de Volkskrant 
+
+Op 5 november heeft Joris Tieleman van de Volkskrant vanuit journalistisch oogpunt feedback gegeven op het concept wat ik hier tot nu heb staan. Ik heb hem wat vragen gesteld over mijn concept, in de hoop dat ik verder mijn concept uit kan werken wat ook interessant is voor de Volkskrant:
+
+- Heb je ideeën over welke interactie je wilt om de data te kunnen onderzoeken?
+- Welke hot-spots zouden interessant zijn om te onderzoeken?
+- Welke invalshoeken zijn belangrijk om mee te nemen in de interactiviteit?
+- Zouden relaties met gebeurtenissen omtrent auto’s in Amsterdam gelegd kunnen worden?
+
+Het eerste antwoord die ik kreeg was eigenlijk al voldoende om me verder op het juiste pad te houden. Joris gaf namelijk het briljante idee om te gaan kijken naar representatie. Welke hot-spots zijn goed voorzien van parkeerplaatsen, en welke minder? Deze invalshoek ga ik zeker meenemen in de visualisatie, en wellicht wel mijn hoofdvraag op afstemmen.
+
+## Nieuwe hoofdvraag
+
+De hoofdvraag heb ik een beetje aangepast naar de feedback die is gegeven. De onderzoeksvragen zullen hetzelfde blijven. De manier waarop ik naar de data ga kijken is alleen veranderd.
+
+Hoe goed worden verschillende bevolkingsgroepen gerepresenteerd als het gaat om parkeermogelijkheden voor aantrekkelijke locaties (hot-spots)?
+
